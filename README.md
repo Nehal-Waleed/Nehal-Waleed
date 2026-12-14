@@ -110,7 +110,6 @@
 ## 📫 Connect With Me
 
 - Email: [Nhalw580@gmail.com](mailto:Nhalw580@gmail.com)
-- GitHub: [Nehal-Waleed](https://github.com/Nehal-Waleed)
 - Location: Assiut, Egypt
 
 ---

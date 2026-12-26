@@ -57,36 +57,33 @@
 - Predicts loan default using a dataset of 32,581 records.
 - Achieved 93.5% accuracy and 82.9% F1-score with Random Forest; lowering the threshold to 0.4 raised default recall from 72.5% to 75.1% (F1 81.7%).
 
-### Skin Lesion Classification – Deep Learning Pipeline
-- Classifies skin lesions into 8 classes (ISIC 2019) using TensorFlow and MobileNetV2.
+### [Skin Lesion Classification – Deep Learning Pipeline](https://github.com/Nehal-Waleed/Skin-Lesion-Classification)
+- Classifies skin lesions into 8 classes (ISIC 2019) using TensorFlow and MobileNetV2 transfer learning.
+- Achieved 57% test accuracy and 56% macro F1-score on a held-out test set.
 
-### BraveFrame – AI-Powered Communication Skills Training App
-- Team Leader of 6; the app helps users improve communication and public speaking.
+### [Real Estate Database Management System](https://github.com/Nehal-Waleed/Real-Estate-Database-Management-System)
+- Designed and implemented a relational database using MySQL.
+- Applied ERD design, normalization (3NF), relationships, and advanced SQL queries.
+
+### [BraveFrame – Software Analysis & Design](https://github.com/Nehal-Waleed/BraveFrame-Developed-Application)
+- Led a team of 6 to analyze and design an AI-powered communication skills app concept.
+- Defined the core features, Business Model Canvas, and ERD.
 
 ### Flight Booking System
 - Developed a Java-based application using Object-Oriented Programming concepts.
 
-### Real Estate Database Management System
-- Designed and implemented a relational database using MySQL.
-- Applied ERD design, normalization (3NF), relationships, and advanced SQL queries.
-
-### Online Store [Live Demo](https://nehal-waleed.github.io/Online-Store-Website-/) | [Code](https://github.com/Nehal-Waleed/Online-Store-Website-)
+### Online Store
 - Developed an interactive online store using HTML, CSS, and JavaScript.
-- Implemented product browsing and shopping cart functionality.
+- [Live Demo](https://nehal-waleed.github.io/Online-Store-Website-/) | [Code](https://github.com/Nehal-Waleed/Online-Store-Website-)
 
 ## 🏆 Experience & Activities
 
-**Enactus Society — Presentation Committee**
-- Ranked among the Top 2 Presentation Committee Members.
-- Delivered presentations and collaborated on project development.
-
-**Project Team Leader**
-- Led a university application project.
-- Organized tasks, coordinated team collaboration, and ensured timely delivery.
-- Applied Software Engineering principles.
-
-**CIB Bank — Summer Program**
+**CIB Bank — Summer Program Internship**
 - Explored Generative AI applications in banking and financial services.
+
+**Enactus Society — Head of Presentation Committee**
+- Delivered presentations and collaborated on project development.
+- Participated in the Enactus Egypt Semi-Finals.
 
 **Rally for Entrepreneurs — Participant**
 - Participated in entrepreneurship challenges.
@@ -99,16 +96,13 @@
 - Cybersecurity Basics — IEEE Student Branch
 - AI Engineering Sessions — IEEE Student Branch
 - Soft Skills Workshop — Student Branch
-- English Language Program — Elementary 2 (A+)
+- English Language Program (A+)
 
 ## 🌟 Achievements
 
-- Ranked 3rd in the First-Year Batch.
-- Ranked fifth in the second-Year Batch.
-- Ranked among the Top 2 Presentation Committee Members at Enactus.
-- Participated in Enactus Egypt Semi-Finals.
-- Head presentation student activity Enactus.
-- Certificate for Outstanding Artwork Contributions — University Art Activity.
+- Ranked 3rd in the first-year batch.
+- Ranked 5th in the second-year batch.
+- Certificate for Ranking among the Top 2 presenters.
 
 ## 🌐 Languages
 

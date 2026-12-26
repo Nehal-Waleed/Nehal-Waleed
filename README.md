@@ -70,7 +70,7 @@
 - Designed and implemented a relational database using MySQL.
 - Applied ERD design, normalization (3NF), relationships, and advanced SQL queries.
 
-### Online Store
+### Online Store [Live Demo](https://nehal-waleed.github.io/Online-Store-Website-/) | [Code](https://github.com/Nehal-Waleed/Online-Store-Website-)
 - Developed an interactive online store using HTML, CSS, and JavaScript.
 - Implemented product browsing and shopping cart functionality.
 
